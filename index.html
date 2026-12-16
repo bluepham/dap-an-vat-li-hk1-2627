@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.css">
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/katex.min.js"></script>
+  <script defer src="https://cdn.jsdelivr.net/npm/katex@0.16.11/dist/contrib/auto-render.min.js"
+    onload="renderMathInElement(document.body, {delimiters:[{left:'$',right:'$',display:false}],throwOnError:false});"></script>
+  <style>
+    :root { --primary:#1d4ed8; --primary-bg:#eff6ff; --border:#dbeafe; --text:#0f172a; --muted:#475569; --ok:#15803d; --ok-bg:#dcfce7; --no:#b91c1c; --no-bg:#fee2e2; }
+    * { box-sizing:border-box; }
+    body { margin:0; font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Times New Roman', serif; background:#f8fafc; color:var(--text); line-height:1.65; }
+    .wrap { max-width:860px; margin:0 auto; padding:16px 14px 48px; }
+    .hero { background:linear-gradient(135deg,#1e3a8a,#2563eb); color:#fff; border-radius:14px; padding:18px 20px; box-shadow:0 8px 24px rgba(30,58,138,.18); }
+    .hero .sub { font-size:13px; opacity:.9; letter-spacing:.2px; }
+    .hero h1 { margin:4px 0 6px; font-size:21px; line-height:1.3; }
+    .badge-row { display:flex; flex-wrap:wrap; gap:8px; margin-top:10px; }
+    .badge { background:rgba(255,255,255,.16); padding:4px 10px; border-radius:999px; font-size:13px; font-weight:600; }
+    .btn-row { display:flex; flex-wrap:wrap; gap:10px; margin-top:14px; }
+    .btn { display:inline-flex; align-items:center; gap:6px; padding:8px 14px; border-radius:8px; text-decoration:none; font-size:14px; font-weight:600; }
+    .btn-white { background:#fff; color:#1e3a8a; }
+    .btn-outline { background:rgba(255,255,255,.14); color:#fff; border:1px solid rgba(255,255,255,.35); }
+    .nav-pills { position:sticky; top:0; z-index:20; display:flex; gap:8px; overflow-x:auto; background:rgba(248,250,252,.94); backdrop-filter:blur(6px); padding:10px 0; border-bottom:1px solid #e2e8f0; margin-top:12px; }
+    .nav-pills a { white-space:nowrap; padding:6px 12px; border-radius:999px; background:#fff; border:1px solid #cbd5e1; color:#1e293b; text-decoration:none; font-size:13px; font-weight:600; }
+    .card { background:#fff; border:1px solid #e2e8f0; border-radius:12px; padding:16px 18px; margin-top:16px; box-shadow:0 1px 4px rgba(15,23,42,.04); }
+    h2 { font-size:18px; color:#1e3a8a; margin:0 0 12px; border-left:4px solid var(--primary); padding-left:10px; }
+    h3 { font-size:15px; color:#334155; margin:14px 0 8px; }
+    table { width:100%; border-collapse:collapse; margin-bottom:10px; font-size:14px; }
+    th, td { border:1px solid #cbd5e1; padding:6px 6px; text-align:center; }
+    th { background:var(--primary-bg); color:#1e3a8a; font-weight:700; }
+    .ans-cell { font-weight:700; color:#0f172a; }
+    .q-item { padding:12px 0; border-bottom:1px dashed #e2e8f0; }
+    .q-item:last-child { border-bottom:none; padding-bottom:0; }
+    .q-head { display:flex; flex-wrap:wrap; align-items:center; gap:8px; margin-bottom:4px; }
+    .q-num { font-weight:700; color:#1e3a8a; font-size:15px; }
+    .pill-ok { background:var(--ok-bg); color:var(--ok); font-weight:700; font-size:12px; padding:2px 9px; border-radius:999px; }
+    .pill-no { background:var(--no-bg); color:var(--no); font-weight:700; font-size:12px; padding:2px 9px; border-radius:999px; }
+    .pill-ans { background:#dbeafe; color:#1e40af; font-weight:700; font-size:12px; padding:2px 9px; border-radius:999px; }
+    details.stem { margin:6px 0; font-size:13.5px; color:var(--muted); background:#f8fafc; padding:6px 10px; border-radius:8px; border:1px solid #e2e8f0; }
+    details.stem summary { cursor:pointer; font-weight:600; color:#334155; }
+    .sub-item { margin:8px 0 0 8px; padding-left:10px; border-left:2px solid #e2e8f0; }
+    .grid-cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(220px, 1fr)); gap:12px; }
+    .exam-link { display:block; background:#fff; border:1px solid #cbd5e1; border-radius:10px; padding:14px; text-decoration:none; color:var(--text); }
+    .exam-link:hover { border-color:var(--primary); background:var(--primary-bg); }
+    .foot { text-align:center; font-size:13px; color:#64748b; margin-top:26px; }
+  </style>
+
+  <title>Đáp án chi tiết HK1 Vật lí 11 &amp; 12 (Mã 101–107, 201–207)</title>
+</head>
+<body>
+  <div class="wrap">
+    <div class="hero">
+      <div class="sub">SỞ GD&amp;ĐT NINH BÌNH · NĂM HỌC 2026 – 2027 · PHẠM HÙNG CƯỜNG</div>
+      <h1>CỔNG TRA CỨU ĐÁP ÁN CHI TIẾT VẬT LÍ 11 &amp; 12 HK1</h1>
+      <div class="badge-row">
+        <span class="badge">14 Đề độc lập</span>
+        <span class="badge">Mã 101–107 &amp; 201–207</span>
+      </div>
+    </div>
+    <div class="card">
+      <h2>Môn Vật lí 11 (Mã đề 101 – 107)</h2>
+      <div class="grid-cards"><a class="exam-link" href="101.html"><strong>Vật lí 11 – Đề số 01</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 101</span> · Đề chuẩn hóa</a><a class="exam-link" href="102.html"><strong>Vật lí 11 – Đề số 02</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 102</span> · Đề chuẩn hóa</a><a class="exam-link" href="103.html"><strong>Vật lí 11 – Đề số 03</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 103</span> · Đề chuẩn hóa</a><a class="exam-link" href="104.html"><strong>Vật lí 11 – Đề số 04</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 104</span> · Đề nâng cao</a><a class="exam-link" href="105.html"><strong>Vật lí 11 – Đề số 05</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 105</span> · Đề nâng cao</a><a class="exam-link" href="106.html"><strong>Vật lí 11 – Đề số 06</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 106</span> · Đề nâng cao</a><a class="exam-link" href="107.html"><strong>Vật lí 11 – Đề số 07</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 107</span> · Đề nâng cao</a></div>
+    </div>
+    <div class="card">
+      <h2>Môn Vật lí 12 (Mã đề 201 – 207)</h2>
+      <div class="grid-cards"><a class="exam-link" href="201.html"><strong>Vật lí 12 – Đề số 01</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 201</span> · Đề chuẩn hóa</a><a class="exam-link" href="202.html"><strong>Vật lí 12 – Đề số 02</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 202</span> · Đề chuẩn hóa</a><a class="exam-link" href="203.html"><strong>Vật lí 12 – Đề số 03</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 203</span> · Đề chuẩn hóa</a><a class="exam-link" href="204.html"><strong>Vật lí 12 – Đề số 04</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 204</span> · Đề nâng cao</a><a class="exam-link" href="205.html"><strong>Vật lí 12 – Đề số 05</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 205</span> · Đề nâng cao</a><a class="exam-link" href="206.html"><strong>Vật lí 12 – Đề số 06</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 206</span> · Đề nâng cao</a><a class="exam-link" href="207.html"><strong>Vật lí 12 – Đề số 07</strong><br><span style="color:#1d4ed8;font-weight:700">Mã đề: 207</span> · Đề nâng cao</a></div>
+    </div>
+    <div class="foot">Quét mã QR trên đầu mỗi đề thi để mở đúng trang đáp án của đề đó.</div>
+  </div>
+</body>
+</html>
